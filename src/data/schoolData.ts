@@ -1,3 +1,8 @@
+import assemblyImg from '../assets/images/compound_assembly_hd_1798399047429.jpg';
+import nurseryImg from '../assets/images/nursery_class_hd_1798399049477.jpg';
+import primaryImg from '../assets/images/primary_class_hd_1798399049727.jpg';
+import shuttleImg from '../assets/images/school_van_hd_1798399048673.jpg';
+
 export interface ClassLevel {
   code: string;
   name: string;
@@ -40,7 +45,14 @@ export const SCHOOL_INFO = {
     {display: '+256 753 029 948', href: 'tel:+256753029948'},
   ],
   officeHours: 'Monday – Friday, 7:30 AM – 5:00 PM · Saturday 8:30 AM – 1:00 PM',
-  flyerImage: '/assets/school/flyer_clean.jpg',
+  flyerImage: `${import.meta.env.BASE_URL}assets/school/flyer_clean.jpg`,
+};
+
+export const SCHOOL_IMAGES = {
+  assembly: assemblyImg,
+  nursery: nurseryImg,
+  primary: primaryImg,
+  shuttle: shuttleImg,
 };
 
 export const CORE_FEATURES = [
@@ -171,7 +183,7 @@ export const STUDENT_SUPPORT = [
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: 'assembly',
-    src: '/assets/school/compound_assembly.jpg',
+    src: SCHOOL_IMAGES.assembly,
     alt: 'Double AA City Nursery and Primary School pupils standing in neat uniform lines on the school compound lawn',
     title: 'Morning Compound Assembly',
     caption: 'Pupils in checkered uniforms gathered on our spacious Layibi compound with teachers before classes begin.',
@@ -179,7 +191,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'nursery',
-    src: '/assets/school/nursery_class.jpg',
+    src: SCHOOL_IMAGES.nursery,
     alt: 'Nursery learners seated at wooden desks inside a bright classroom at Double AA City School',
     title: 'Nursery Section (K1 – K3)',
     caption: 'Attentive early-years learners guided closely by dedicated nursery teachers in a bright classroom.',
@@ -187,7 +199,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'primary',
-    src: '/assets/school/primary_class.jpg',
+    src: SCHOOL_IMAGES.primary,
     alt: 'Primary section pupils writing in exercise books at wooden desks inside Double AA City School',
     title: 'Primary Section (P.1 – P.6)',
     caption: 'Structured primary lessons focused on neat handwriting, literacy, mathematics, and exam readiness.',
@@ -195,7 +207,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'shuttle',
-    src: '/assets/school/school_van.jpg',
+    src: SCHOOL_IMAGES.shuttle,
     alt: 'Double AA City Nursery and Primary School branded white and blue shuttle van',
     title: 'School Shuttle Van',
     caption: 'Our branded school transport vehicle providing reliable daily pickups across Layibi and Gulu City.',

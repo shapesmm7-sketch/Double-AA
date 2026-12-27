@@ -1,5 +1,5 @@
 import {ArrowRight, FileText} from 'lucide-react';
-import {SCHOOL_INFO} from '../data/schoolData';
+import {SCHOOL_IMAGES, SCHOOL_INFO} from '../data/schoolData';
 import {SchoolCrest} from './SchoolCrest';
 import {SafeImage} from './SafeImage';
 
@@ -65,43 +65,46 @@ export function HeroSection({onRegisterClick, onViewFlyerClick}: HeroSectionProp
             </div>
           </div>
 
-          {/* Right Column: Authentic School Photo Collage */}
+          {/* Right Column: High-Resolution School Photo Collage */}
           <div className="lg:col-span-6 grid grid-cols-2 gap-3 sm:gap-4 h-full min-h-[340px]">
-            <div className="col-span-2 relative rounded-xl overflow-hidden border border-[#14532D]/10 min-h-[210px] sm:min-h-[240px]">
+            <div className="col-span-2 relative rounded-xl overflow-hidden border border-[#14532D]/10 min-h-[210px] sm:min-h-[250px] aspect-[16/9]">
               <SafeImage
-                src="/assets/school/compound_assembly.jpg"
+                src={SCHOOL_IMAGES.assembly}
                 alt="Double AA City Nursery and Primary School pupils standing in neat uniform lines at morning assembly"
                 fallbackLabel="Morning Compound Assembly"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-[center_35%]"
+                eager
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/75 via-black/30 to-transparent" />
               <div className="absolute bottom-3 left-4 right-4 text-white">
                 <p className="text-sm font-semibold">Morning Assembly · Layibi Campus</p>
-                <p className="text-xs text-white/85">Pupils in checkered uniforms guided by dedicated teachers</p>
+                <p className="text-xs text-white/90">Pupils in checkered uniforms guided by dedicated teachers</p>
               </div>
             </div>
 
-            <div className="relative rounded-xl overflow-hidden border border-[#14532D]/10 min-h-[135px]">
+            <div className="relative rounded-xl overflow-hidden border border-[#14532D]/10 min-h-[140px] aspect-[16/10]">
               <SafeImage
-                src="/assets/school/nursery_class.jpg"
+                src={SCHOOL_IMAGES.nursery}
                 alt="Nursery learners seated at classroom desks at Double AA City School"
                 fallbackLabel="Nursery Classes K1–K3"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-center"
+                eager
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
               <p className="absolute bottom-2.5 left-3 right-3 text-xs font-semibold text-white">
                 Nursery Section · K1–K3
               </p>
             </div>
 
-            <div className="relative rounded-xl overflow-hidden border border-[#14532D]/10 min-h-[135px]">
+            <div className="relative rounded-xl overflow-hidden border border-[#14532D]/10 min-h-[140px] aspect-[16/10]">
               <SafeImage
-                src="/assets/school/school_van.jpg"
+                src={SCHOOL_IMAGES.shuttle}
                 alt="Double AA City Nursery and Primary School shuttle van"
                 fallbackLabel="School Shuttle Van"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-center"
+                eager
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
               <p className="absolute bottom-2.5 left-3 right-3 text-xs font-semibold text-white">
                 School Shuttle Transport
               </p>

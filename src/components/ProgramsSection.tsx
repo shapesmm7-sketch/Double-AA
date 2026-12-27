@@ -1,5 +1,5 @@
 import {useState} from 'react';
-import {NURSERY_CLASSES, PRIMARY_CLASSES, STUDENT_SUPPORT} from '../data/schoolData';
+import {NURSERY_CLASSES, PRIMARY_CLASSES, SCHOOL_IMAGES, STUDENT_SUPPORT} from '../data/schoolData';
 import {SafeImage} from './SafeImage';
 
 type ProgramTab = 'nursery' | 'primary' | 'support';
@@ -76,10 +76,10 @@ export function ProgramsSection() {
             <div className="lg:col-span-4 rounded-xl overflow-hidden border border-[#14532D]/10 bg-[#F1F5F2] flex flex-col">
               <div className="h-56 sm:h-64">
                 <SafeImage
-                  src="/assets/school/nursery_class.jpg"
+                  src={SCHOOL_IMAGES.nursery}
                   alt="Nursery section learners inside Double AA City classroom"
                   fallbackLabel="Nursery Classroom K1–K3"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-center"
                 />
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between">
@@ -129,10 +129,10 @@ export function ProgramsSection() {
             <div className="lg:col-span-4 rounded-xl overflow-hidden border border-[#14532D]/10 bg-[#F1F5F2] flex flex-col">
               <div className="h-56 sm:h-64">
                 <SafeImage
-                  src="/assets/school/primary_class.jpg"
+                  src={SCHOOL_IMAGES.primary}
                   alt="Primary section pupils writing attentively in class at Double AA City School"
                   fallbackLabel="Primary Classroom P.1–P.6"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-center"
                 />
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between">
@@ -182,10 +182,10 @@ export function ProgramsSection() {
             <div className="lg:col-span-5 rounded-xl overflow-hidden border border-[#14532D]/10 bg-[#F1F5F2] flex flex-col">
               <div className="h-60 sm:h-72">
                 <SafeImage
-                  src="/assets/school/school_van.jpg"
+                  src={SCHOOL_IMAGES.shuttle}
                   alt="Double AA City Nursery and Primary School white and blue shuttle van"
                   fallbackLabel="School Shuttle Van"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-center"
                 />
               </div>
               <div className="p-6">
