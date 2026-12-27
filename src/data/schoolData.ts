@@ -1,8 +1,3 @@
-import assemblyImg from '../assets/images/compound_assembly_hd_1798399047429.jpg';
-import nurseryImg from '../assets/images/nursery_class_hd_1798399049477.jpg';
-import primaryImg from '../assets/images/primary_class_hd_1798399049727.jpg';
-import shuttleImg from '../assets/images/school_van_hd_1798399048673.jpg';
-
 export interface ClassLevel {
   code: string;
   name: string;
@@ -49,10 +44,10 @@ export const SCHOOL_INFO = {
 };
 
 export const SCHOOL_IMAGES = {
-  assembly: assemblyImg,
-  nursery: nurseryImg,
-  primary: primaryImg,
-  shuttle: shuttleImg,
+  assembly: `${import.meta.env.BASE_URL}assets/school/compound_assembly.jpg`,
+  nursery: `${import.meta.env.BASE_URL}assets/school/nursery_class.jpg`,
+  primary: `${import.meta.env.BASE_URL}assets/school/primary_class.jpg`,
+  shuttle: `${import.meta.env.BASE_URL}assets/school/school_van.jpg`,
 };
 
 export const CORE_FEATURES = [
