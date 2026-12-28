@@ -15,12 +15,6 @@ export interface GalleryPhoto {
   aspectClass: string;
 }
 
-export interface TermSchedule {
-  term: string;
-  period: string;
-  highlights: string;
-}
-
 export interface FaqItem {
   question: string;
   answer: string;
@@ -236,34 +230,6 @@ export const ADMISSION_STEPS = [
     step: '04',
     title: 'Confirm Seat & Uniform',
     description: 'Receive your official 2026 admission slip, termly fee card, uniform fitting, and optional shuttle route assignment.',
-  },
-];
-
-export const DAILY_ROUTINE = [
-  {time: '07:30 – 08:00', activity: 'Arrival, shuttle drop-off & morning compound assembly'},
-  {time: '08:00 – 10:30', activity: 'Core Literacy, Phonics & Mathematics lessons'},
-  {time: '10:30 – 11:00', activity: 'Mid-morning break & warm nutritious porridge'},
-  {time: '11:00 – 13:00', activity: 'Science, Social Studies, Creative Arts & guided reading'},
-  {time: '13:00 – 14:00', activity: 'Lunch & supervised rest (Nursery afternoon nap for K1–K2)'},
-  {time: '14:00 – 15:45', activity: 'Remedial coaching, games, Music/Dance & homework prep'},
-  {time: '16:00', activity: 'Afternoon prayers, parent pickup & school shuttle departure'},
-];
-
-export const TERM_CALENDAR_2026: TermSchedule[] = [
-  {
-    term: 'Term I · 2026',
-    period: 'February – May 2026',
-    highlights: 'New pupil orientation, baseline assessments, mid-term parent consultations & Term I examinations.',
-  },
-  {
-    term: 'Term II · 2026',
-    period: 'May – August 2026',
-    highlights: 'Sports & athletics day on the Layibi grounds, reading competitions & mid-year academic reports.',
-  },
-  {
-    term: 'Term III · 2026',
-    period: 'September – December 2026',
-    highlights: 'K3 graduation ceremony, Primary Leaving Examinations (P.7), promotion examinations for P.1–P.6 & annual thanksgiving assembly.',
   },
 ];
 

@@ -10,7 +10,7 @@ const NAV_LINKS = [
   {label: 'Programs', href: '#programs'},
   {label: 'Admissions', href: '#admissions'},
   {label: 'Campus Life', href: '#campus-life'},
-  {label: 'Calendar', href: '#calendar'},
+  {label: 'FAQ', href: '#faq'},
   {label: 'Contact', href: '#contact'},
 ];
 

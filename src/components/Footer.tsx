@@ -38,8 +38,8 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#calendar" className="hover:text-white hover:underline underline-offset-4">
-                  Term Calendar &amp; FAQ
+                <a href="#faq" className="hover:text-white hover:underline underline-offset-4">
+                  Frequently Asked Questions
                 </a>
               </li>
               <li>
