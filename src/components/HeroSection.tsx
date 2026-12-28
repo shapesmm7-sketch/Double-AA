@@ -1,14 +1,13 @@
-import {ArrowRight, FileText} from 'lucide-react';
+import {ArrowRight} from 'lucide-react';
 import {SCHOOL_IMAGES, SCHOOL_INFO} from '../data/schoolData';
 import {SchoolCrest} from './SchoolCrest';
 import {SafeImage} from './SafeImage';
 
 interface HeroSectionProps {
   onRegisterClick: () => void;
-  onViewFlyerClick: () => void;
 }
 
-export function HeroSection({onRegisterClick, onViewFlyerClick}: HeroSectionProps) {
+export function HeroSection({onRegisterClick}: HeroSectionProps) {
   return (
     <section id="top" className="border-b border-[#14532D]/10 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 lg:pt-14 lg:pb-16">
@@ -29,7 +28,7 @@ export function HeroSection({onRegisterClick, onViewFlyerClick}: HeroSectionProp
               </div>
 
               <p className="text-xs font-medium tracking-wide text-[#854D0E] mb-3">
-                2026 Academic Year · Registration in Progress · Nursery K1–K3 & Primary P.1–P.6
+                2026 Academic Year · Registration in Progress · Nursery K1–K3 &amp; Primary P.1–P.7
               </p>
 
               <h1
@@ -40,7 +39,7 @@ export function HeroSection({onRegisterClick, onViewFlyerClick}: HeroSectionProp
               </h1>
 
               <p className="text-base sm:text-lg text-[#3A4D42] leading-relaxed max-w-xl mb-8">
-                A welcoming, disciplined learning community in Layibi offering structured Nursery education (K1–K3) and Primary schooling (P.1–P.6) with affordable school fees, dedicated teachers, and school shuttle transport.
+                A welcoming, disciplined learning community in Layibi offering structured Nursery education (K1–K3) and Primary schooling (P.1–P.7) with affordable school fees, dedicated teachers, and school shuttle transport.
               </p>
             </div>
 
@@ -52,15 +51,6 @@ export function HeroSection({onRegisterClick, onViewFlyerClick}: HeroSectionProp
               >
                 <span>Register for 2026</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
-              </button>
-
-              <button
-                type="button"
-                onClick={onViewFlyerClick}
-                className="inline-flex items-center gap-2 px-5 py-3.5 text-sm font-semibold text-[#14532D] bg-[#F1F5F2] rounded-lg hover:bg-[#E4ECE6] transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14532D]"
-              >
-                <FileText className="w-4 h-4" aria-hidden="true" />
-                <span>View Official Flyer</span>
               </button>
             </div>
           </div>
@@ -117,7 +107,7 @@ export function HeroSection({onRegisterClick, onViewFlyerClick}: HeroSectionProp
           <div>
             <p className="text-xs font-medium text-[#54685C] mb-1">Academic Sections</p>
             <p className="text-sm font-semibold text-[#132018]">
-              Nursery (K1 – K3) · Primary (P.1 – P.6)
+              Nursery (K1 – K3) · Primary (P.1 – P.7)
             </p>
           </div>
           <div>

@@ -11,7 +11,6 @@ import {Footer} from './components/Footer';
 
 export default function App() {
   const [preselectedClass, setPreselectedClass] = useState('K1');
-  const [showFlyerModal, setShowFlyerModal] = useState(false);
 
   const scrollToRegister = () => {
     const el = document.getElementById('register');
@@ -30,18 +29,11 @@ export default function App() {
       <Navbar onRegisterClick={scrollToRegister} />
 
       <main className="flex-1">
-        <HeroSection
-          onRegisterClick={scrollToRegister}
-          onViewFlyerClick={() => setShowFlyerModal(true)}
-        />
+        <HeroSection onRegisterClick={scrollToRegister} />
         <WhyDoubleAA />
         <ProgramsSection />
         <AdmissionsSection onSelectClassForRegister={handleSelectClassForRegister} />
-        <CampusGallery
-          showFlyerModal={showFlyerModal}
-          onOpenFlyerModal={() => setShowFlyerModal(true)}
-          onCloseFlyerModal={() => setShowFlyerModal(false)}
-        />
+        <CampusGallery />
         <CalendarAndFaq />
         <RegistrationContactSection preselectedClass={preselectedClass} />
       </main>

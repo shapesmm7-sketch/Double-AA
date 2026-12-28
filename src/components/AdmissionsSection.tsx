@@ -14,7 +14,7 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
   const selectedClassOptions =
     selectedSection === 'nursery'
       ? ['K1 (Baby Class)', 'K2 (Middle Class)', 'K3 (Top Class)']
-      : ['P.1', 'P.2', 'P.3', 'P.4', 'P.5', 'P.6'];
+      : ['P.1', 'P.2', 'P.3', 'P.4', 'P.5', 'P.6', 'P.7'];
 
   const [chosenClass, setChosenClass] = useState('K1');
 
@@ -37,7 +37,7 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
             Admissions &amp; Affordable Fee Guide
           </h2>
           <p className="text-base text-[#3A4D42] leading-relaxed">
-            Enrolment is currently open for both Nursery (K1–K3) and Primary (P.1–P.6). Follow four straightforward steps at our Layibi campus or reserve a placement slot online.
+            Enrolment is currently open for both Nursery (K1–K3) and Primary (P.1–P.7). Follow four straightforward steps at our Layibi campus or reserve a placement slot online.
           </p>
         </div>
 
@@ -73,7 +73,7 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-4 h-4 text-[#14532D] mt-0.5 shrink-0" aria-hidden="true" />
-                  <span>Previous school terminal report card for Primary transfers (P.2–P.6).</span>
+                  <span>Previous school terminal report card for Primary transfers (P.2–P.7).</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-4 h-4 text-[#14532D] mt-0.5 shrink-0" aria-hidden="true" />
@@ -128,7 +128,7 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
                       : 'text-white/85 hover:text-white'
                   }`}
                 >
-                  Primary (P.1–P.6)
+                  Primary (P.1–P.7)
                 </button>
               </div>
 

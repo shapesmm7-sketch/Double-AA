@@ -30,7 +30,7 @@ export function WhyDoubleAA() {
           </div>
         </div>
 
-        {/* 4 Core Features from Official Flyer */}
+        {/* 4 Core Features */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
           {CORE_FEATURES.map((feature) => (
             <article

@@ -40,7 +40,6 @@ export const SCHOOL_INFO = {
     {display: '+256 753 029 948', href: 'tel:+256753029948'},
   ],
   officeHours: 'Monday – Friday, 7:30 AM – 5:00 PM · Saturday 8:30 AM – 1:00 PM',
-  flyerImage: `${import.meta.env.BASE_URL}assets/school/flyer_clean.jpg`,
 };
 
 export const SCHOOL_IMAGES = {
@@ -63,7 +62,7 @@ export const CORE_FEATURES = [
     title: 'Dedicated Teachers',
     summary:
       'Qualified, patient Ugandan educators who track each child’s reading, writing, numeracy, and daily character development.',
-    detail: 'Close teacher-to-pupil guidance from Kindergarten through Primary Six.',
+    detail: 'Close teacher-to-pupil guidance from Kindergarten through Primary Seven.',
   },
   {
     index: '03',
@@ -76,7 +75,7 @@ export const CORE_FEATURES = [
     index: '04',
     title: 'Quality Classes for Kids',
     summary:
-      'Structured Early Childhood Development in K1–K3 and disciplined Uganda National Curriculum mastery across P.1–P.6.',
+      'Structured Early Childhood Development in K1–K3 and disciplined Uganda National Curriculum mastery across P.1–P.7.',
     detail: 'Balanced daily timetable blending academics, moral values, and co-curricular life.',
   },
 ];
@@ -147,10 +146,17 @@ export const PRIMARY_CLASSES: ClassLevel[] = [
   },
   {
     code: 'P.4 – P.6',
-    name: 'Upper Primary Mastery',
+    name: 'Upper Primary Foundation',
     ageRange: '9 – 12 Years',
     focus: 'Rigorous subject specialisation, continuous assessment testing, debate, and thorough upper-primary preparation.',
     subjects: ['English Language & Literature', 'Mathematics', 'Integrated Science', 'Social Studies (SST)', 'Religious Education & P.E.'],
+  },
+  {
+    code: 'P.7',
+    name: 'Primary Seven (Candidate Class)',
+    ageRange: '12 – 13 Years',
+    focus: 'Focused Uganda National Examinations Board (UNEB) Primary Leaving Examination (PLE) preparation, mock assessments, and secondary school readiness.',
+    subjects: ['English Language', 'Mathematics', 'Integrated Science', 'Social Studies & Religious Education', 'PLE Revision & Coaching'],
   },
 ];
 
@@ -196,7 +202,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     id: 'primary',
     src: SCHOOL_IMAGES.primary,
     alt: 'Primary section pupils writing in exercise books at wooden desks inside Double AA City School',
-    title: 'Primary Section (P.1 – P.6)',
+    title: 'Primary Section (P.1 – P.7)',
     caption: 'Structured primary lessons focused on neat handwriting, literacy, mathematics, and exam readiness.',
     aspectClass: 'aspect-[16/10]',
   },
@@ -219,7 +225,7 @@ export const ADMISSION_STEPS = [
   {
     step: '02',
     title: 'Child Placement Check',
-    description: 'Brief, friendly readiness conversation for K1–K3 or a short English & Math placement check for P.1–P.6.',
+    description: 'Brief, friendly readiness conversation for K1–K3 or a short English & Math placement check for P.1–P.7.',
   },
   {
     step: '03',
@@ -257,7 +263,7 @@ export const TERM_CALENDAR_2026: TermSchedule[] = [
   {
     term: 'Term III · 2026',
     period: 'September – December 2026',
-    highlights: 'K3 graduation ceremony, promotion examinations for P.1–P.6 & annual thanksgiving assembly.',
+    highlights: 'K3 graduation ceremony, Primary Leaving Examinations (P.7), promotion examinations for P.1–P.6 & annual thanksgiving assembly.',
   },
 ];
 
@@ -265,7 +271,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'Which classes are open for 2026 registration?',
     answer:
-      'Registration is open across both sections: the Nursery Section (K1 Baby Class, K2 Middle Class, and K3 Top Class) and the Primary Section (P.1 through P.6).',
+      'Registration is open across both sections: the Nursery Section (K1 Baby Class, K2 Middle Class, and K3 Top Class) and the Primary Section (P.1 through P.7).',
   },
   {
     question: 'Where exactly is Double AA City School located in Gulu City?',
@@ -285,6 +291,6 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'What items should we bring when coming to register a child?',
     answer:
-      'Please bring two recent passport photos of the child, a copy of the birth certificate or immunisation card (for Nursery), and the previous school’s terminal report card for Primary transfers (P.2–P.6).',
+      'Please bring two recent passport photos of the child, a copy of the birth certificate or immunisation card (for Nursery), and the previous school’s terminal report card for Primary transfers (P.2–P.7).',
   },
 ];

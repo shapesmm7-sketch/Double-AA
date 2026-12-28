@@ -1,56 +1,34 @@
 import {useEffect, useState} from 'react';
-import {Expand, FileText, X} from 'lucide-react';
-import {GALLERY_PHOTOS, SCHOOL_INFO, type GalleryPhoto} from '../data/schoolData';
+import {Expand, X} from 'lucide-react';
+import {GALLERY_PHOTOS, type GalleryPhoto} from '../data/schoolData';
 import {SafeImage} from './SafeImage';
 
-interface CampusGalleryProps {
-  showFlyerModal: boolean;
-  onCloseFlyerModal: () => void;
-  onOpenFlyerModal: () => void;
-}
-
-export function CampusGallery({
-  showFlyerModal,
-  onCloseFlyerModal,
-  onOpenFlyerModal,
-}: CampusGalleryProps) {
+export function CampusGallery() {
   const [activePhoto, setActivePhoto] = useState<GalleryPhoto | null>(null);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setActivePhoto(null);
-        onCloseFlyerModal();
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [onCloseFlyerModal]);
+  }, []);
 
   return (
     <section id="campus-life" className="py-16 lg:py-20 bg-white border-b border-[#14532D]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
-          <div>
-            <p className="text-xs font-medium text-[#54685C] mb-2">
-              Campus Life · Layibi, Gulu City
-            </p>
-            <h2
-              className="font-display font-semibold text-[#132018] tracking-tight"
-              style={{fontSize: 'clamp(1.75rem, 3vw, 2.5rem)', textWrap: 'balance'}}
-            >
-              Inside Double AA City School
-            </h2>
-          </div>
-
-          <button
-            type="button"
-            onClick={onOpenFlyerModal}
-            className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-[#14532D] bg-[#F1F5F2] rounded-lg hover:bg-[#E4ECE6] transition-colors whitespace-nowrap shrink-0 cursor-pointer self-start sm:self-auto"
+        <div className="mb-10">
+          <p className="text-xs font-medium text-[#54685C] mb-2">
+            Campus Life · Layibi, Gulu City
+          </p>
+          <h2
+            className="font-display font-semibold text-[#132018] tracking-tight"
+            style={{fontSize: 'clamp(1.75rem, 3vw, 2.5rem)', textWrap: 'balance'}}
           >
-            <FileText className="w-4 h-4" aria-hidden="true" />
-            <span>View Official 2026 Flyer</span>
-          </button>
+            Inside Double AA City School
+          </h2>
         </div>
 
         {/* 2x2 Photo Grid */}
@@ -122,46 +100,6 @@ export function CampusGallery({
         </div>
       )}
 
-      {/* Official Flyer Modal */}
-      {showFlyerModal && (
-        <div
-          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-center justify-center p-4"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Official 2026 Registration Flyer"
-          onClick={onCloseFlyerModal}
-        >
-          <div
-            className="bg-white rounded-xl max-w-lg w-full overflow-hidden shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="flex items-center justify-between px-5 py-3.5 border-b border-[#14532D]/10">
-              <div>
-                <h4 className="text-sm font-semibold text-[#132018]">
-                  Official 2026 Admissions Flyer
-                </h4>
-                <p className="text-xs text-[#54685C]">{SCHOOL_INFO.fullName}</p>
-              </div>
-              <button
-                type="button"
-                onClick={onCloseFlyerModal}
-                className="w-10 h-10 inline-flex items-center justify-center rounded-lg text-[#4A5E52] hover:bg-[#F1F5F2] cursor-pointer"
-                aria-label="Close flyer preview"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-            <div className="bg-[#FAFBF9] max-h-[75vh] overflow-y-auto p-3 flex justify-center">
-              <SafeImage
-                src={SCHOOL_INFO.flyerImage}
-                alt="Official 2026 Registration Flyer for Double AA City Nursery and Primary School"
-                fallbackLabel="2026 Official Registration Flyer"
-                className="w-full h-auto max-w-md rounded-lg border border-[#14532D]/10"
-              />
-            </div>
-          </div>
-        </div>
-      )}
     </section>
   );
 }

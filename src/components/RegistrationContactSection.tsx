@@ -19,7 +19,7 @@ interface RegistrationContactSectionProps {
 
 const STORAGE_KEY = 'double_aa_city_enquiries_2026';
 
-const CLASS_OPTIONS = ['K1', 'K2', 'K3', 'P.1', 'P.2', 'P.3', 'P.4', 'P.5', 'P.6'];
+const CLASS_OPTIONS = ['K1', 'K2', 'K3', 'P.1', 'P.2', 'P.3', 'P.4', 'P.5', 'P.6', 'P.7'];
 
 export function RegistrationContactSection({
   preselectedClass,
@@ -176,7 +176,7 @@ export function RegistrationContactSection({
         >
           <div className="mb-6">
             <p className="text-xs font-medium text-[#14532D] mb-1">
-              2026 Academic Year · Nursery (K1–K3) &amp; Primary (P.1–P.6)
+              2026 Academic Year · Nursery (K1–K3) &amp; Primary (P.1–P.7)
             </p>
             <h3 className="font-display text-2xl font-semibold text-[#132018]">
               Register Your Child / Request Fee Slip
@@ -305,6 +305,7 @@ export function RegistrationContactSection({
                       <option value="P.4">P.4 — Primary Four</option>
                       <option value="P.5">P.5 — Primary Five</option>
                       <option value="P.6">P.6 — Primary Six</option>
+                      <option value="P.7">P.7 — Primary Seven</option>
                     </optgroup>
                   </select>
                 </div>

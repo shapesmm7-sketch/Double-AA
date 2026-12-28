@@ -19,7 +19,7 @@ export function ProgramsSection() {
               className="font-display font-semibold text-[#132018] tracking-tight"
               style={{fontSize: 'clamp(1.75rem, 3vw, 2.5rem)', textWrap: 'balance'}}
             >
-              Nursery (K1–K3) &amp; Primary (P.1–P.6)
+              Nursery (K1–K3) &amp; Primary (P.1–P.7)
             </h2>
           </div>
 
@@ -53,7 +53,7 @@ export function ProgramsSection() {
                   : 'text-[#4A5E52] hover:text-[#132018]'
               }`}
             >
-              Primary (P.1 – P.6)
+              Primary (P.1 – P.7)
             </button>
             <button
               type="button"
@@ -131,7 +131,7 @@ export function ProgramsSection() {
                 <SafeImage
                   src={SCHOOL_IMAGES.primary}
                   alt="Primary section pupils writing attentively in class at Double AA City School"
-                  fallbackLabel="Primary Classroom P.1–P.6"
+                  fallbackLabel="Primary Classroom P.1–P.7"
                   className="w-full h-full object-cover object-center"
                 />
               </div>
@@ -139,14 +139,14 @@ export function ProgramsSection() {
                 <div>
                   <p className="text-xs font-medium text-[#54685C] mb-1">Uganda National Primary Curriculum</p>
                   <h3 className="font-display text-xl font-semibold text-[#132018] mb-2">
-                    Academic Rigour from P.1 to P.6
+                    Academic Rigour from P.1 to P.7
                   </h3>
                   <p className="text-sm text-[#3A4D42] leading-relaxed">
-                    Lower Primary strengthens literacy and numeracy before transitioning into full subject mastery, weekly tests, and structured revision in Upper Primary.
+                    Lower Primary strengthens literacy and numeracy before transitioning into full subject mastery, weekly tests, and structured PLE preparation through Primary Seven.
                   </p>
                 </div>
                 <p className="text-xs font-mono text-[#14532D] mt-4 pt-3 border-t border-[#14532D]/10">
-                  Classes: P.1 · P.2 · P.3 · P.4 · P.5 · P.6
+                  Classes: P.1 · P.2 · P.3 · P.4 · P.5 · P.6 · P.7
                 </p>
               </div>
             </div>
