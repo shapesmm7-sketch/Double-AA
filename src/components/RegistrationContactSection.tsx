@@ -1,5 +1,5 @@
 import {useEffect, useState, type FormEvent} from 'react';
-import {CheckCircle2, Clock, MapPin, Phone} from 'lucide-react';
+import {CheckCircle2, Clock, MapPin, MessageCircle, Phone} from 'lucide-react';
 import {SCHOOL_INFO} from '../data/schoolData';
 
 export interface SavedEnquiry {
@@ -20,6 +20,24 @@ interface RegistrationContactSectionProps {
 const STORAGE_KEY = 'double_aa_city_enquiries_2026';
 
 const CLASS_OPTIONS = ['K1', 'K2', 'K3', 'P.1', 'P.2', 'P.3', 'P.4', 'P.5', 'P.6', 'P.7'];
+
+function buildWhatsAppUrl(record: SavedEnquiry): string {
+  const lines = [
+    `*Registration Enquiry — ${SCHOOL_INFO.fullName}*`,
+    `Reference: ${record.id}`,
+    `Parent / Guardian: ${record.parentName}`,
+    `Phone: ${record.phone}`,
+    `Pupil Name: ${record.pupilName}`,
+    `Applying Class: ${record.targetClass}`,
+    `Shuttle Transport: ${record.needsTransport ? 'Requested' : 'Not requested'}`,
+  ];
+
+  if (record.notes) {
+    lines.push(`Notes: ${record.notes}`);
+  }
+
+  return `https://wa.me/${SCHOOL_INFO.whatsappNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
+}
 
 export function RegistrationContactSection({
   preselectedClass,
@@ -95,6 +113,15 @@ export function RegistrationContactSection({
     } catch {
       // ignore storage quota failures
     }
+
+    const whatsappUrl = buildWhatsAppUrl(newRecord);
+    const link = document.createElement('a');
+    link.href = whatsappUrl;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
 
     setParentName('');
     setPhone('');
@@ -216,13 +243,24 @@ export function RegistrationContactSection({
                 </p>
               </div>
 
-              <button
-                type="button"
-                onClick={() => setLatestSubmission(null)}
-                className="px-4 py-2.5 text-sm font-semibold text-white bg-[#14532D] rounded-lg hover:bg-[#0F3F22] transition-colors whitespace-nowrap cursor-pointer"
-              >
-                Register Another Pupil
-              </button>
+              <div className="flex flex-wrap items-center gap-3">
+                <a
+                  href={buildWhatsAppUrl(latestSubmission)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-[#14532D] rounded-lg hover:bg-[#0F3F22] transition-colors whitespace-nowrap"
+                >
+                  <MessageCircle className="w-4 h-4" aria-hidden="true" />
+                  <span>Open in WhatsApp</span>
+                </a>
+                <button
+                  type="button"
+                  onClick={() => setLatestSubmission(null)}
+                  className="px-4 py-2.5 text-sm font-semibold text-[#14532D] bg-[#F1F5F2] rounded-lg hover:bg-[#E4ECE6] transition-colors whitespace-nowrap cursor-pointer"
+                >
+                  Register Another Pupil
+                </button>
+              </div>
             </div>
           ) : (
             <form onSubmit={handleSubmit} noValidate className="space-y-4">
@@ -340,9 +378,10 @@ export function RegistrationContactSection({
               <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <button
                   type="submit"
-                  className="px-6 py-3 text-sm font-semibold text-white bg-[#14532D] rounded-lg hover:bg-[#0F3F22] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-[#14532D] rounded-lg hover:bg-[#0F3F22] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                 >
-                  Submit 2026 Registration Enquiry
+                  <MessageCircle className="w-4 h-4" aria-hidden="true" />
+                  <span>Submit Registration Enquiry</span>
                 </button>
                 <p className="text-xs text-[#54685C]">
                   Or call directly:{' '}

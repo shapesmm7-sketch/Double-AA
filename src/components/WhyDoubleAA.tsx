@@ -5,7 +5,7 @@ export function WhyDoubleAA() {
     <section className="py-16 lg:py-20 bg-[#FAFBF9] border-b border-[#14532D]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Lead & Mission/Vision Split */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 mb-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 mb-6">
           <div className="lg:col-span-5">
             <p className="text-xs font-medium text-[#54685C] mb-2">
               Why Families Choose Double AA City · Motto: “{SCHOOL_INFO.motto}”
@@ -20,12 +20,45 @@ export function WhyDoubleAA() {
 
           <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div className="bg-white border border-[#14532D]/10 rounded-xl p-6">
-              <h3 className="text-sm font-semibold text-[#14532D] mb-2">Our Mission</h3>
-              <p className="text-sm text-[#3A4D42] leading-relaxed">{MISSION_VISION.mission}</p>
+              <h3 className="text-sm font-semibold text-[#14532D] mb-2">School Vision</h3>
+              <p className="text-sm text-[#3A4D42] leading-relaxed">{MISSION_VISION.vision}</p>
             </div>
             <div className="bg-white border border-[#14532D]/10 rounded-xl p-6">
-              <h3 className="text-sm font-semibold text-[#14532D] mb-2">Our Vision</h3>
-              <p className="text-sm text-[#3A4D42] leading-relaxed">{MISSION_VISION.vision}</p>
+              <h3 className="text-sm font-semibold text-[#14532D] mb-2">School Mission</h3>
+              <p className="text-sm text-[#3A4D42] leading-relaxed">{MISSION_VISION.mission}</p>
+            </div>
+          </div>
+        </div>
+
+        {/* School Goals, Philosophy & Motto */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-14">
+          <div className="lg:col-span-6 bg-white border border-[#14532D]/10 rounded-xl p-6">
+            <h3 className="text-sm font-semibold text-[#14532D] mb-3">School Goals</h3>
+            <ul className="space-y-2.5 text-sm text-[#3A4D42] leading-relaxed">
+              {MISSION_VISION.goals.map((goal, idx) => (
+                <li key={goal} className="flex items-start gap-3">
+                  <span className="font-mono text-xs font-medium text-[#854D0E] mt-0.5 tabular-nums shrink-0">
+                    0{idx + 1}.
+                  </span>
+                  <span>{goal}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="lg:col-span-3 bg-white border border-[#14532D]/10 rounded-xl p-6 flex flex-col justify-between">
+            <div>
+              <h3 className="text-sm font-semibold text-[#14532D] mb-2">School Philosophy</h3>
+              <p className="text-sm text-[#3A4D42] leading-relaxed">{MISSION_VISION.philosophy}</p>
+            </div>
+          </div>
+
+          <div className="lg:col-span-3 bg-[#14532D] text-white rounded-xl p-6 flex flex-col justify-between">
+            <div>
+              <h3 className="text-xs font-medium text-[#FEF08A] mb-2">School Motto</h3>
+              <p className="font-display text-xl font-semibold leading-snug">
+                “{MISSION_VISION.motto}”
+              </p>
             </div>
           </div>
         </div>

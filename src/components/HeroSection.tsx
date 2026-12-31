@@ -49,7 +49,7 @@ export function HeroSection({onRegisterClick}: HeroSectionProps) {
                 onClick={onRegisterClick}
                 className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-[#14532D] rounded-lg hover:bg-[#0F3F22] transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14532D]"
               >
-                <span>Register for 2026</span>
+                <span>Register Your Child</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </button>
             </div>

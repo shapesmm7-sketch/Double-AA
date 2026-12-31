@@ -37,14 +37,14 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
             Admissions &amp; Affordable Fee Guide
           </h2>
           <p className="text-base text-[#3A4D42] leading-relaxed">
-            Enrolment is currently open for both Nursery (K1–K3) and Primary (P.1–P.7). Follow four straightforward steps at our Layibi campus or reserve a placement slot online.
+            Enrolment is currently open for both Nursery (K1–K3) and Primary (P.1–P.7). Call our admissions desk, visit our Layibi campus, or submit a registration enquiry online.
           </p>
         </div>
 
-        {/* 4-Step Admission Process */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+        {/* Admission Step */}
+        <div className="mb-12">
           {ADMISSION_STEPS.map((item) => (
-            <div key={item.step} className="bg-white border border-[#14532D]/10 rounded-xl p-6">
+            <div key={item.step} className="bg-white border border-[#14532D]/10 rounded-xl p-6 max-w-2xl">
               <p className="font-mono text-xs font-medium text-[#14532D] mb-2 tabular-nums">
                 Step {item.step}
               </p>
@@ -63,14 +63,6 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
                 What to Bring for Registration
               </h3>
               <ul className="space-y-3 text-sm text-[#3A4D42] mb-6">
-                <li className="flex items-start gap-3">
-                  <Check className="w-4 h-4 text-[#14532D] mt-0.5 shrink-0" aria-hidden="true" />
-                  <span>Two recent passport-size photographs of the pupil.</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Check className="w-4 h-4 text-[#14532D] mt-0.5 shrink-0" aria-hidden="true" />
-                  <span>Copy of birth certificate or child health/immunisation card (Nursery K1–K3).</span>
-                </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-4 h-4 text-[#14532D] mt-0.5 shrink-0" aria-hidden="true" />
                   <span>Previous school terminal report card for Primary transfers (P.2–P.7).</span>

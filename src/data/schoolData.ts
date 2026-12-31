@@ -33,6 +33,7 @@ export const SCHOOL_INFO = {
     {display: '+256 782 546 781', href: 'tel:+256782546781'},
     {display: '+256 753 029 948', href: 'tel:+256753029948'},
   ],
+  whatsappNumber: '256753029948',
   officeHours: 'Monday – Friday, 7:30 AM – 5:00 PM · Saturday 8:30 AM – 1:00 PM',
 };
 
@@ -75,10 +76,14 @@ export const CORE_FEATURES = [
 ];
 
 export const MISSION_VISION = {
-  mission:
-    'To nurture disciplined, God-fearing, and academically confident learners through dedicated teaching, affordable quality education, and a safe school community in Gulu City.',
-  vision:
-    'To be a leading nursery and primary institution in Northern Uganda recognised for strong foundational literacy, moral integrity, and holistic child development.',
+  vision: 'A prosperous Uganda with educated and skilled citizens.',
+  mission: 'To provide education and skills development through teaching and learning.',
+  goals: [
+    'To build facilities to enable pupils start, continue and complete pre-primary and primary education.',
+    'To identify and recruit people/staff who qualify to serve the school at different levels and positions.',
+  ],
+  philosophy: 'Working together happily as brothers and sisters.',
+  motto: SCHOOL_INFO.motto,
   values: [
     {
       title: 'Faith & Integrity',
@@ -214,28 +219,13 @@ export const ADMISSION_STEPS = [
   {
     step: '01',
     title: 'Enquire or Apply Online',
-    description: 'Call +256 782 546 781 / +256 753 029 948, visit our Layibi office, or submit the 2026 registration form below.',
-  },
-  {
-    step: '02',
-    title: 'Child Placement Check',
-    description: 'Brief, friendly readiness conversation for K1–K3 or a short English & Math placement check for P.1–P.7.',
-  },
-  {
-    step: '03',
-    title: 'Submit Documents',
-    description: 'Bring 2 passport photographs, birth certificate or immunisation card (Nursery), and last report card (Primary transfers).',
-  },
-  {
-    step: '04',
-    title: 'Confirm Seat & Uniform',
-    description: 'Receive your official 2026 admission slip, termly fee card, uniform fitting, and optional shuttle route assignment.',
+    description: 'Call +256 782 546 781 / +256 753 029 948, visit our Layibi office, or submit the registration form below.',
   },
 ];
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
-    question: 'Which classes are open for 2026 registration?',
+    question: 'Which classes are open for registration?',
     answer:
       'Registration is open across both sections: the Nursery Section (K1 Baby Class, K2 Middle Class, and K3 Top Class) and the Primary Section (P.1 through P.7).',
   },
@@ -257,6 +247,6 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'What items should we bring when coming to register a child?',
     answer:
-      'Please bring two recent passport photos of the child, a copy of the birth certificate or immunisation card (for Nursery), and the previous school’s terminal report card for Primary transfers (P.2–P.7).',
+      'Please bring the previous school’s terminal report card for Primary transfers (P.2–P.7) along with a parent or guardian national ID and active phone contact.',
   },
 ];
