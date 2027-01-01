@@ -4,12 +4,70 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
+const DEFAULT_SITE_URL = 'https://shapesmm7-sketch.github.io/Double-AA/';
+
+function normalizeSiteUrl(raw: string): string {
+  const trimmed = raw.trim();
+  const withScheme = /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
+  return withScheme.endsWith('/') ? withScheme : `${withScheme}/`;
+}
+
+function resolveSiteUrl(rootDir: string): string {
+  const envUrl = process.env.SITE_URL?.trim();
+  if (envUrl) {
+    return normalizeSiteUrl(envUrl);
+  }
+
+  for (const cnamePath of [path.resolve(rootDir, 'public/CNAME'), path.resolve(rootDir, 'CNAME')]) {
+    if (fs.existsSync(cnamePath)) {
+      const domain = fs
+        .readFileSync(cnamePath, 'utf-8')
+        .split(/\r?\n/)
+        .map((line) => line.trim())
+        .find((line) => line.length > 0);
+      if (domain) {
+        return normalizeSiteUrl(domain);
+      }
+    }
+  }
+
+  return DEFAULT_SITE_URL;
+}
+
 export default defineConfig(() => {
+  const siteUrl = resolveSiteUrl(__dirname);
+
   return {
     base: './',
     plugins: [
       react(),
       tailwindcss(),
+      {
+        name: 'custom-domain-seo-files',
+        apply: 'build' as const,
+        transformIndexHtml(html: string): string {
+          return html.split(DEFAULT_SITE_URL).join(siteUrl);
+        },
+        closeBundle(error?: Error): void {
+          if (error) {
+            return;
+          }
+          const distDir = path.resolve(__dirname, 'dist');
+          for (const fileName of ['robots.txt', 'sitemap.xml']) {
+            const filePath = path.resolve(distDir, fileName);
+            if (fs.existsSync(filePath)) {
+              const content = fs.readFileSync(filePath, 'utf-8');
+              fs.writeFileSync(filePath, content.split(DEFAULT_SITE_URL).join(siteUrl), 'utf-8');
+            }
+          }
+
+          const rootCname = path.resolve(__dirname, 'CNAME');
+          const distCname = path.resolve(distDir, 'CNAME');
+          if (fs.existsSync(rootCname) && !fs.existsSync(distCname)) {
+            fs.copyFileSync(rootCname, distCname);
+          }
+        },
+      },
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.

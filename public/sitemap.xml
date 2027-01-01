@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://shapesmm7-sketch.github.io/Double-AA/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://shapesmm7-sketch.github.io/Double-AA/assets/school/compound_assembly.jpg</image:loc>
+      <image:title>Double AA City Nursery and Primary School Morning Assembly</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shapesmm7-sketch.github.io/Double-AA/assets/school/nursery_class.jpg</image:loc>
+      <image:title>Double AA City Nursery Section Classroom (K1 to K3)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shapesmm7-sketch.github.io/Double-AA/assets/school/primary_class.jpg</image:loc>
+      <image:title>Double AA City Primary Section Classroom (P.1 to P.7)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shapesmm7-sketch.github.io/Double-AA/assets/school/school_van.jpg</image:loc>
+      <image:title>Double AA City Nursery and Primary School Shuttle Van</image:title>
+    </image:image>
+  </url>
+</urlset>
