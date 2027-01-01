@@ -244,9 +244,14 @@ export function RegistrationContactSection({
                 </p>
                 <p className="pt-2 text-xs text-[#4A5E52]">
                   Next step: Please visit our Layibi Division campus opposite Lubaga Kica Tree Nursery Bed near Petrocity Petrol Station, or call{' '}
-                  <a href={SCHOOL_INFO.phones[0].href} className="font-mono text-[#14532D] underline">
-                    {SCHOOL_INFO.phones[0].display}
-                  </a>{' '}
+                  {SCHOOL_INFO.phones.map((p, idx) => (
+                    <span key={p.display}>
+                      {idx > 0 && ' / '}
+                      <a href={p.href} className="font-mono text-[#14532D] underline">
+                        {p.display}
+                      </a>
+                    </span>
+                  ))}{' '}
                   quoting reference <span className="font-mono">{latestSubmission.id}</span> to complete placement and collect your fee card.
                 </p>
               </div>
@@ -415,9 +420,14 @@ export function RegistrationContactSection({
                 </button>
                 <p className="text-xs text-[#54685C]">
                   Or call directly:{' '}
-                  <a href={SCHOOL_INFO.phones[0].href} className="font-mono text-[#14532D] hover:underline">
-                    {SCHOOL_INFO.phones[0].display}
-                  </a>
+                  {SCHOOL_INFO.phones.map((p, idx) => (
+                    <span key={p.display}>
+                      {idx > 0 && ' / '}
+                      <a href={p.href} className="font-mono text-[#14532D] hover:underline">
+                        {p.display}
+                      </a>
+                    </span>
+                  ))}
                 </p>
               </div>
             </form>

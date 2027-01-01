@@ -80,9 +80,14 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
               </p>
               <p className="text-sm text-[#4A5E52] leading-relaxed">
                 Double AA City maintains parent-friendly termly fees for both Day and Boarding sections. Families may pay in structured instalments per term through the school bursar’s office in Layibi. Call{' '}
-                <a href={SCHOOL_INFO.phones[0].href} className="font-mono text-[#132018] underline underline-offset-2">
-                  {SCHOOL_INFO.phones[0].display}
-                </a>{' '}
+                {SCHOOL_INFO.phones.map((phone, idx) => (
+                  <span key={phone.display}>
+                    {idx > 0 && ' / '}
+                    <a href={phone.href} className="font-mono text-[#132018] underline underline-offset-2">
+                      {phone.display}
+                    </a>
+                  </span>
+                ))}{' '}
                 for the exact fee slip for your child’s class.
               </p>
             </div>

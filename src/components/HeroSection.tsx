@@ -125,9 +125,14 @@ export function HeroSection({onRegisterClick}: HeroSectionProps) {
           <div>
             <p className="text-xs font-medium text-[#54685C] mb-1">Admissions Desk</p>
             <p className="text-sm font-semibold text-[#132018] font-mono tabular-nums">
-              <a href={SCHOOL_INFO.phones[0].href} className="hover:text-[#14532D] underline-offset-2 hover:underline">
-                {SCHOOL_INFO.phones[0].display}
-              </a>
+              {SCHOOL_INFO.phones.map((phone, idx) => (
+                <span key={phone.display}>
+                  {idx > 0 && ' / '}
+                  <a href={phone.href} className="hover:text-[#14532D] underline-offset-2 hover:underline">
+                    {phone.display}
+                  </a>
+                </span>
+              ))}
             </p>
           </div>
         </div>
