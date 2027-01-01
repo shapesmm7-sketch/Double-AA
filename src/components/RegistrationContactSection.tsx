@@ -8,6 +8,7 @@ export interface SavedEnquiry {
   phone: string;
   pupilName: string;
   targetClass: string;
+  attendanceMode: 'Day' | 'Boarding';
   needsTransport: boolean;
   notes: string;
   submittedAt: string;
@@ -17,7 +18,7 @@ interface RegistrationContactSectionProps {
   preselectedClass: string;
 }
 
-const STORAGE_KEY = 'double_aa_city_enquiries_2026';
+const STORAGE_KEY = 'double_aa_city_enquiries';
 
 const CLASS_OPTIONS = ['K1', 'K2', 'K3', 'P.1', 'P.2', 'P.3', 'P.4', 'P.5', 'P.6', 'P.7'];
 
@@ -29,6 +30,7 @@ function buildWhatsAppUrl(record: SavedEnquiry): string {
     `Phone: ${record.phone}`,
     `Pupil Name: ${record.pupilName}`,
     `Applying Class: ${record.targetClass}`,
+    `Section: ${record.attendanceMode}`,
     `Shuttle Transport: ${record.needsTransport ? 'Requested' : 'Not requested'}`,
   ];
 
@@ -46,6 +48,7 @@ export function RegistrationContactSection({
   const [phone, setPhone] = useState('');
   const [pupilName, setPupilName] = useState('');
   const [targetClass, setTargetClass] = useState('K1');
+  const [attendanceMode, setAttendanceMode] = useState<'Day' | 'Boarding'>('Day');
   const [needsTransport, setNeedsTransport] = useState(false);
   const [notes, setNotes] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
@@ -80,7 +83,7 @@ export function RegistrationContactSection({
 
     const digitsOnly = cleanPhone.replace(/\D/g, '');
     if (digitsOnly.length < 9) {
-      setErrorMsg('Please enter a valid Uganda phone number (e.g. +256 782 546 781).');
+      setErrorMsg('Please enter a valid Uganda phone number (e.g. +256 753 029 948).');
       return;
     }
 
@@ -89,13 +92,14 @@ export function RegistrationContactSection({
       return;
     }
 
-    const refCode = `DAA-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+    const refCode = `DAA-${Math.floor(1000 + Math.random() * 9000)}`;
     const newRecord: SavedEnquiry = {
       id: refCode,
       parentName: cleanParent,
       phone: cleanPhone,
       pupilName: cleanPupil,
       targetClass,
+      attendanceMode,
       needsTransport,
       notes: notes.trim(),
       submittedAt: new Date().toLocaleDateString('en-UG', {
@@ -145,7 +149,7 @@ export function RegistrationContactSection({
               Find Us in Layibi, Gulu City
             </h2>
             <p className="text-sm text-[#3A4D42] leading-relaxed mb-8">
-              Parents and guardians are warmly welcome to tour our classrooms, meet our headteacher and teaching staff, and pick up 2026 registration forms in person.
+              Parents and guardians are warmly welcome to tour our classrooms and boarding facilities, meet our headteacher and teaching staff, and pick up registration forms in person.
             </p>
 
             <div className="space-y-5">
@@ -188,22 +192,22 @@ export function RegistrationContactSection({
 
           <div className="bg-[#FAFBF9] border border-[#14532D]/10 rounded-xl p-5">
             <p className="text-xs font-semibold text-[#14532D] mb-1.5">
-              Directions from Kampala Highway
+              Directions Along Gulu–Kampala Highway
             </p>
             <p className="text-sm text-[#3A4D42] leading-relaxed">
-              From Gulu–Kampala Highway in Layibi Division, turn onto Mathew Otukene Road and proceed 100 metres inside to reach the Double AA City Nursery and Primary School gate.
+              Find Double AA City Nursery and Primary School along the Gulu to Kampala Highway in Layibi Division, opposite Lubaga Kica Tree Nursery Bed, near Petrocity Petrol Station.
             </p>
           </div>
         </div>
 
-        {/* Right Column: 2026 Online Registration Enquiry Form */}
+        {/* Right Column: Online Registration Enquiry Form */}
         <div
           id="register"
           className="lg:col-span-7 bg-[#FAFBF9] border border-[#14532D]/15 rounded-xl p-6 sm:p-8"
         >
           <div className="mb-6">
             <p className="text-xs font-medium text-[#14532D] mb-1">
-              2026 Academic Year · Nursery (K1–K3) &amp; Primary (P.1–P.7)
+              Day &amp; Boarding · Nursery (K1–K3) &amp; Primary (P.1–P.7)
             </p>
             <h3 className="font-display text-2xl font-semibold text-[#132018]">
               Register Your Child / Request Fee Slip
@@ -216,11 +220,11 @@ export function RegistrationContactSection({
                 <CheckCircle2 className="w-6 h-6 text-[#14532D] shrink-0 mt-0.5" aria-hidden="true" />
                 <div>
                   <h4 className="text-base font-semibold text-[#132018]">
-                    2026 Registration Request Saved
+                    Registration Request Saved
                   </h4>
                   <p className="text-sm text-[#3A4D42] mt-1">
                     Reference <span className="font-mono font-semibold text-[#14532D]">{latestSubmission.id}</span> has been recorded for{' '}
-                    <span className="font-semibold">{latestSubmission.pupilName}</span> ({latestSubmission.targetClass}).
+                    <span className="font-semibold">{latestSubmission.pupilName}</span> ({latestSubmission.targetClass} · {latestSubmission.attendanceMode}).
                   </p>
                 </div>
               </div>
@@ -231,13 +235,17 @@ export function RegistrationContactSection({
                   {latestSubmission.parentName} ({latestSubmission.phone})
                 </p>
                 <p>
+                  <span className="font-medium text-[#132018]">Section:</span>{' '}
+                  {latestSubmission.attendanceMode}
+                </p>
+                <p>
                   <span className="font-medium text-[#132018]">Shuttle Transport:</span>{' '}
                   {latestSubmission.needsTransport ? 'Requested' : 'Not requested'}
                 </p>
                 <p className="pt-2 text-xs text-[#4A5E52]">
-                  Next step: Please visit our Layibi office on Mathew Otukene Road or call{' '}
+                  Next step: Please visit our Layibi Division campus opposite Lubaga Kica Tree Nursery Bed near Petrocity Petrol Station, or call{' '}
                   <a href={SCHOOL_INFO.phones[0].href} className="font-mono text-[#14532D] underline">
-                    +256 782 546 781
+                    {SCHOOL_INFO.phones[0].display}
                   </a>{' '}
                   quoting reference <span className="font-mono">{latestSubmission.id}</span> to complete placement and collect your fee card.
                 </p>
@@ -323,7 +331,7 @@ export function RegistrationContactSection({
 
                 <div>
                   <label htmlFor="target-class" className="block text-xs font-semibold text-[#132018] mb-1.5">
-                    Applying Class (2026)
+                    Applying Class
                   </label>
                   <select
                     id="target-class"
@@ -346,6 +354,28 @@ export function RegistrationContactSection({
                       <option value="P.7">P.7 — Primary Seven</option>
                     </optgroup>
                   </select>
+                </div>
+              </div>
+
+              <div>
+                <p className="block text-xs font-semibold text-[#132018] mb-1.5">
+                  Attendance Option (Day / Boarding)
+                </p>
+                <div className="grid grid-cols-2 gap-2 p-1 bg-white border border-[#14532D]/20 rounded-lg">
+                  {(['Day', 'Boarding'] as const).map((mode) => (
+                    <button
+                      key={mode}
+                      type="button"
+                      onClick={() => setAttendanceMode(mode)}
+                      className={`py-2 px-3 text-xs sm:text-sm font-semibold rounded-md transition-colors cursor-pointer ${
+                        attendanceMode === mode
+                          ? 'bg-[#14532D] text-white'
+                          : 'text-[#3A4D42] hover:bg-[#F1F5F2]'
+                      }`}
+                    >
+                      {mode}
+                    </button>
+                  ))}
                 </div>
               </div>
 
@@ -386,7 +416,7 @@ export function RegistrationContactSection({
                 <p className="text-xs text-[#54685C]">
                   Or call directly:{' '}
                   <a href={SCHOOL_INFO.phones[0].href} className="font-mono text-[#14532D] hover:underline">
-                    +256 782 546 781
+                    {SCHOOL_INFO.phones[0].display}
                   </a>
                 </p>
               </div>

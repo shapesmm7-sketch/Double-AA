@@ -189,12 +189,12 @@ export function ProgramsSection() {
                 />
               </div>
               <div className="p-6">
-                <p className="text-xs font-medium text-[#54685C] mb-1">Safe Pupil Commute</p>
+                <p className="text-xs font-medium text-[#54685C] mb-1">Day &amp; Boarding Support</p>
                 <h3 className="font-display text-xl font-semibold text-[#132018] mb-2">
-                  Dedicated Double AA City Shuttle
+                  Shuttle Transport &amp; Boarding Care
                 </h3>
                 <p className="text-sm text-[#3A4D42] leading-relaxed">
-                  Our branded school shuttle connects Layibi and surrounding Gulu City zones directly to our campus 100m off the Kampala Highway.
+                  Our branded shuttle serves Day scholars across Layibi and Gulu City to our campus on the Gulu–Kampala Highway (opposite Lubaga Kica Tree Nursery Bed, near Petrocity), while our Boarding section provides structured residential care.
                 </p>
               </div>
             </div>

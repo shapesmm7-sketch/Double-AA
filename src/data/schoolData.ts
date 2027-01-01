@@ -23,14 +23,13 @@ export interface FaqItem {
 export const SCHOOL_INFO = {
   shortName: 'Double AA City School',
   fullName: 'Double AA City Nursery and Primary School',
+  schoolType: 'Day & Boarding · Nursery and Primary School',
   motto: 'With God We Can',
-  academicYear: '2026',
-  registrationStatus: 'Registration in Progress for 2026 Academic Year',
-  addressLine1: 'Gulu City, Layibi, Mathew Otukene Road',
-  addressLine2: '100m off the Kampala Highway',
+  registrationStatus: 'Registration in Progress · Day & Boarding',
+  addressLine1: 'Gulu–Kampala Highway, Layibi Division',
+  addressLine2: 'Opposite Lubaga Kica Tree Nursery Bed, near Petrocity Petrol Station',
   district: 'Gulu City, Northern Uganda',
   phones: [
-    {display: '+256 782 546 781', href: 'tel:+256782546781'},
     {display: '+256 753 029 948', href: 'tel:+256753029948'},
   ],
   whatsappNumber: '256753029948',
@@ -63,14 +62,14 @@ export const CORE_FEATURES = [
     index: '03',
     title: 'Conducive Learning Environment',
     summary:
-      'Set 100 metres off the Kampala Highway on Mathew Otukene Road in Layibi—quiet, fenced, green, and free from highway disruption.',
-    detail: 'Orderly brick classrooms, open assembly lawn, and supervised play areas.',
+      'Located along the Gulu–Kampala Highway in Layibi Division, opposite Lubaga Kica Tree Nursery Bed near Petrocity Petrol Station—accessible, fenced, and welcoming for both Day and Boarding pupils.',
+    detail: 'Orderly brick classrooms, boarding care, open assembly lawn, and supervised play areas.',
   },
   {
     index: '04',
     title: 'Quality Classes for Kids',
     summary:
-      'Structured Early Childhood Development in K1–K3 and disciplined Uganda National Curriculum mastery across P.1–P.7.',
+      'Structured Early Childhood Development in K1–K3 and disciplined Uganda National Curriculum mastery across P.1–P.7 for Day and Boarding learners.',
     detail: 'Balanced daily timetable blending academics, moral values, and co-curricular life.',
   },
 ];
@@ -167,6 +166,12 @@ export const STUDENT_SUPPORT = [
     highlights: ['Doorstep & junction pickups', 'Morning arrival before 7:45 AM assembly', 'Afternoon safe drop-off'],
   },
   {
+    title: 'Day & Boarding Care',
+    description:
+      'Flexible Day scholar and Boarding sections for Nursery and Primary pupils, offering safe dormitories, evening prep, and warm pastoral supervision.',
+    highlights: ['Safe, supervised boarding section', 'Dedicated matrons and wardens', 'Structured evening study & rest'],
+  },
+  {
     title: 'Daily Meals & Nutrition',
     description:
       'Warm mid-morning porridge and balanced midday meals prepared hygienically on campus so young learners stay energised.',
@@ -219,25 +224,25 @@ export const ADMISSION_STEPS = [
   {
     step: '01',
     title: 'Enquire or Apply Online',
-    description: 'Call +256 782 546 781 / +256 753 029 948, visit our Layibi office, or submit the registration form below.',
+    description: 'Call +256 753 029 948, visit our Layibi Division campus, or submit the registration form below.',
   },
 ];
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
-    question: 'Which classes are open for registration?',
+    question: 'Which classes and sections are open for registration?',
     answer:
-      'Registration is open across both sections: the Nursery Section (K1 Baby Class, K2 Middle Class, and K3 Top Class) and the Primary Section (P.1 through P.7).',
+      'Double AA City is a Day and Boarding Nursery and Primary School. Registration is open across the Nursery Section (K1 Baby Class, K2 Middle Class, and K3 Top Class) and the Primary Section (P.1 through P.7).',
   },
   {
     question: 'Where exactly is Double AA City School located in Gulu City?',
     answer:
-      'We are located in Gulu City, Layibi Division, along Mathew Otukene Road—just 100 metres off the Kampala Highway, making drop-offs quick and safe away from main-road traffic.',
+      'We are located along the Gulu to Kampala Highway in Layibi Division, opposite Lubaga Kica Tree Nursery Bed, near Petrocity Petrol Station.',
   },
   {
-    question: 'Does the school provide transport for pupils?',
+    question: 'Does the school offer both Day and Boarding sections as well as transport?',
     answer:
-      'Yes. Double AA City Nursery and Primary School operates a branded school shuttle van covering Layibi and surrounding Gulu City neighbourhoods. You can request route availability during registration.',
+      'Yes. Parents can enrol children in either the Day or Boarding section. For Day scholars, Double AA City operates a branded school shuttle van covering Layibi and surrounding Gulu City neighbourhoods.',
   },
   {
     question: 'How affordable are the school fees and can parents pay in instalments?',

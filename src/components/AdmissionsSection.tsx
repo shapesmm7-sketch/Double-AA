@@ -28,7 +28,7 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-12">
           <p className="text-xs font-medium text-[#854D0E] mb-2">
-            2026 Academic Year · Hurry &amp; Register Now
+            Day &amp; Boarding · Hurry &amp; Register Now
           </p>
           <h2
             className="font-display font-semibold text-[#132018] tracking-tight mb-3"
@@ -37,7 +37,7 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
             Admissions &amp; Affordable Fee Guide
           </h2>
           <p className="text-base text-[#3A4D42] leading-relaxed">
-            Enrolment is currently open for both Nursery (K1–K3) and Primary (P.1–P.7). Call our admissions desk, visit our Layibi campus, or submit a registration enquiry online.
+            Enrolment is currently open for Day and Boarding pupils across Nursery (K1–K3) and Primary (P.1–P.7). Call our admissions desk, visit our Layibi Division campus, or submit a registration enquiry online.
           </p>
         </div>
 
@@ -79,20 +79,20 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
                 Affordable School Fees &amp; Instalment Policy
               </p>
               <p className="text-sm text-[#4A5E52] leading-relaxed">
-                Double AA City maintains parent-friendly termly fees. Families may pay in structured instalments per term through the school bursar’s office in Layibi. Call{' '}
+                Double AA City maintains parent-friendly termly fees for both Day and Boarding sections. Families may pay in structured instalments per term through the school bursar’s office in Layibi. Call{' '}
                 <a href={SCHOOL_INFO.phones[0].href} className="font-mono text-[#132018] underline underline-offset-2">
-                  +256 782 546 781
+                  {SCHOOL_INFO.phones[0].display}
                 </a>{' '}
-                for the exact 2026 fee slip for your child’s class.
+                for the exact fee slip for your child’s class.
               </p>
             </div>
           </div>
 
-          {/* Right: Interactive 2026 Placement & Support Selector */}
+          {/* Right: Interactive Placement & Support Selector */}
           <div className="lg:col-span-6 bg-[#14532D] text-white rounded-xl p-6 sm:p-8 flex flex-col justify-between">
             <div>
               <p className="text-xs font-medium text-[#FEF08A] mb-2">
-                Prepare Your Child’s 2026 Enrolment Package
+                Prepare Your Child’s Enrolment Package
               </p>
               <h3 className="font-display text-2xl font-semibold mb-5">
                 Select Section &amp; Support Options
@@ -126,7 +126,7 @@ export function AdmissionsSection({onSelectClassForRegister}: AdmissionsSectionP
 
               {/* Class Level Picker */}
               <div className="mb-5">
-                <p className="text-xs text-white/80 mb-2">Target Class for 2026:</p>
+                <p className="text-xs text-white/80 mb-2">Target Class:</p>
                 <div className="flex flex-wrap gap-2">
                   {selectedClassOptions.map((cls) => {
                     const shortCode = cls.split(' ')[0];

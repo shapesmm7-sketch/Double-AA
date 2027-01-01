@@ -14,7 +14,7 @@ export function Footer() {
               </p>
               <p className="text-xs text-[#FEF08A] mt-0.5">Motto: “{SCHOOL_INFO.motto}”</p>
               <p className="text-sm text-white/75 mt-3 leading-relaxed max-w-sm">
-                Providing affordable, quality Nursery (K1–K3) and Primary (P.1–P.7) education in a nurturing, disciplined environment in Layibi, Gulu City.
+                A Day and Boarding Nursery (K1–K3) and Primary (P.1–P.7) school providing affordable, quality education and skills development in Layibi Division, Gulu City.
               </p>
             </div>
           </div>
@@ -29,7 +29,7 @@ export function Footer() {
               </li>
               <li>
                 <a href="#admissions" className="hover:text-white hover:underline underline-offset-4">
-                  2026 Admissions &amp; Fees
+                  Admissions &amp; Fees
                 </a>
               </li>
               <li>
@@ -67,8 +67,8 @@ export function Footer() {
         </div>
 
         <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-white/65">
-          <p>© {SCHOOL_INFO.academicYear} {SCHOOL_INFO.fullName}. All rights reserved.</p>
-          <p>Nursery Section (K1–K3) · Primary Section (P.1–P.7) · Layibi, Gulu City</p>
+          <p>© {new Date().getFullYear()} {SCHOOL_INFO.fullName}. All rights reserved.</p>
+          <p>Day &amp; Boarding · Nursery (K1–K3) · Primary (P.1–P.7) · Layibi Division, Gulu City</p>
         </div>
       </div>
     </footer>

@@ -28,7 +28,7 @@ export function HeroSection({onRegisterClick}: HeroSectionProps) {
               </div>
 
               <p className="text-xs font-medium tracking-wide text-[#854D0E] mb-3">
-                2026 Academic Year · Registration in Progress · Nursery K1–K3 &amp; Primary P.1–P.7
+                Day &amp; Boarding · Nursery K1–K3 &amp; Primary P.1–P.7 · Registration in Progress
               </p>
 
               <h1
@@ -39,7 +39,7 @@ export function HeroSection({onRegisterClick}: HeroSectionProps) {
               </h1>
 
               <p className="text-base sm:text-lg text-[#3A4D42] leading-relaxed max-w-xl mb-8">
-                A welcoming, disciplined learning community in Layibi offering structured Nursery education (K1–K3) and Primary schooling (P.1–P.7) with affordable school fees, dedicated teachers, and school shuttle transport.
+                A welcoming, disciplined Day and Boarding Nursery and Primary school along the Gulu–Kampala Highway in Layibi Division, offering Nursery education (K1–K3) and Primary schooling (P.1–P.7) with affordable fees, dedicated teachers, and shuttle transport.
               </p>
             </div>
 
@@ -105,32 +105,28 @@ export function HeroSection({onRegisterClick}: HeroSectionProps) {
         {/* Full-Width 4-Column Operational Strip Below Hero Split */}
         <div className="mt-10 pt-8 border-t border-[#14532D]/10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <div>
-            <p className="text-xs font-medium text-[#54685C] mb-1">Academic Sections</p>
+            <p className="text-xs font-medium text-[#54685C] mb-1">School Sections</p>
             <p className="text-sm font-semibold text-[#132018]">
-              Nursery (K1 – K3) · Primary (P.1 – P.7)
+              Day &amp; Boarding · Nursery (K1 – K3) · Primary (P.1 – P.7)
             </p>
           </div>
           <div>
             <p className="text-xs font-medium text-[#54685C] mb-1">Campus Location</p>
             <p className="text-sm font-semibold text-[#132018]">
-              Layibi, Mathew Otukene Rd · 100m off Kampala Hwy
+              Gulu–Kampala Hwy, Layibi Division · Opp. Lubaga Kica Tree Nursery Bed, near Petrocity
             </p>
           </div>
           <div>
-            <p className="text-xs font-medium text-[#54685C] mb-1">2026 Admissions</p>
+            <p className="text-xs font-medium text-[#54685C] mb-1">Admissions</p>
             <p className="text-sm font-semibold text-[#14532D]">
-              Registration Open · Hurry &amp; Register Now
+              Registration Open · Day &amp; Boarding
             </p>
           </div>
           <div>
             <p className="text-xs font-medium text-[#54685C] mb-1">Admissions Desk</p>
             <p className="text-sm font-semibold text-[#132018] font-mono tabular-nums">
               <a href={SCHOOL_INFO.phones[0].href} className="hover:text-[#14532D] underline-offset-2 hover:underline">
-                +256 782 546 781
-              </a>
-              {' / '}
-              <a href={SCHOOL_INFO.phones[1].href} className="hover:text-[#14532D] underline-offset-2 hover:underline">
-                +256 753 029 948
+                {SCHOOL_INFO.phones[0].display}
               </a>
             </p>
           </div>

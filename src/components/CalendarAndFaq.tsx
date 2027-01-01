@@ -18,7 +18,7 @@ export function CalendarAndFaq() {
             Frequently Asked Questions
           </h2>
           <p className="text-sm text-[#3A4D42] leading-relaxed">
-            Quick answers on 2026 registration, campus location in Layibi, school shuttle transport, and fee instalments.
+            Quick answers on Day &amp; Boarding registration, our Layibi Division campus location, school shuttle transport, and fee instalments.
           </p>
         </div>
 
