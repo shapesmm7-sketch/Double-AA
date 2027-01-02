@@ -30,6 +30,7 @@ export const SCHOOL_INFO = {
   addressLine2: 'Opposite Lubaga Kica Tree Nursery Bed, near Petrocity Petrol Station',
   district: 'Gulu City, Northern Uganda',
   phones: [
+    {display: '+256 393 101 711', href: 'tel:+256393101711'},
     {display: '+256 773 348 059', href: 'tel:+256773348059'},
     {display: '+256 753 029 948', href: 'tel:+256753029948'},
   ],
@@ -466,7 +467,7 @@ export const ADMISSION_STEPS = [
   {
     step: '01',
     title: 'Enquire or Apply Online',
-    description: 'Call +256 773 348 059 / +256 753 029 948, visit our Layibi Division campus, or submit the registration form below.',
+    description: 'Call +256 393 101 711 / +256 773 348 059 / +256 753 029 948, visit our Layibi Division campus, or submit the registration form below.',
   },
 ];
 
