@@ -21,9 +21,26 @@ export function CreativeWearSection() {
   return (
     <section id="creative-wear" className="py-14 lg:py-20 bg-white border-b border-[#14532D]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-center">
-          {/* Portrait Creative Wear Showcase */}
-          <div className="md:col-span-5">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-12 items-center">
+          {/* Single Heading & Description (on top on mobile, top-right on desktop) */}
+          <div className="md:col-span-7 md:col-start-6 md:row-start-1 md:self-end">
+            <p className="text-xs font-medium text-[#854D0E] mb-2 inline-flex items-center gap-1.5">
+              <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>{CREATIVE_WEAR.eyebrow}</span>
+            </p>
+            <h2
+              className="font-display font-semibold text-[#132018] tracking-tight mb-3"
+              style={{fontSize: 'clamp(1.75rem, 3vw, 2.5rem)', textWrap: 'balance'}}
+            >
+              {CREATIVE_WEAR.title}
+            </h2>
+            <p className="text-sm sm:text-base text-[#3A4D42] leading-relaxed max-w-2xl">
+              {CREATIVE_WEAR.description}
+            </p>
+          </div>
+
+          {/* Portrait Creative Wear Showcase (below heading on mobile, left column on desktop) */}
+          <div className="md:col-span-5 md:col-start-1 md:row-start-1 md:row-span-2">
             <button
               type="button"
               onClick={() => setLightboxOpen(true)}
@@ -42,22 +59,8 @@ export function CreativeWearSection() {
             </button>
           </div>
 
-          {/* Single Heading, Description & Key Highlights */}
-          <div className="md:col-span-7">
-            <p className="text-xs font-medium text-[#854D0E] mb-2 inline-flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>{CREATIVE_WEAR.eyebrow}</span>
-            </p>
-            <h2
-              className="font-display font-semibold text-[#132018] tracking-tight mb-4"
-              style={{fontSize: 'clamp(1.75rem, 3vw, 2.5rem)', textWrap: 'balance'}}
-            >
-              {CREATIVE_WEAR.title}
-            </h2>
-            <p className="text-sm sm:text-base text-[#3A4D42] leading-relaxed max-w-2xl mb-8">
-              {CREATIVE_WEAR.description}
-            </p>
-
+          {/* Key Highlights (below photo on mobile, bottom-right on desktop) */}
+          <div className="md:col-span-7 md:col-start-6 md:row-start-2 md:self-start">
             <div className="divide-y divide-[#14532D]/10 border-t border-b border-[#14532D]/10">
               {CREATIVE_WEAR.highlights.map((item, idx) => (
                 <div key={item.title} className="py-4 flex items-start gap-4">

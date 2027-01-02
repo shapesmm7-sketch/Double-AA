@@ -230,26 +230,9 @@ export function ProgramsSection() {
         )}
 
         {/* Compact D.E.A.R. Day Reading Culture Spotlight */}
-        <div className="mt-10 bg-[#FAFBF9] border border-[#14532D]/10 rounded-xl p-4 sm:p-6 flex flex-col sm:flex-row items-center sm:items-stretch gap-5 sm:gap-7">
-          <button
-            type="button"
-            onClick={() => setDearLightboxOpen(true)}
-            className="group relative w-full max-w-[240px] sm:w-48 lg:w-52 shrink-0 aspect-[3/4] rounded-lg overflow-hidden bg-[#F1F5F2] border border-[#14532D]/10 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14532D]"
-            aria-label={`Enlarge photograph: ${DEAR_DAY.photo.title}`}
-          >
-            <SafeImage
-              src={DEAR_DAY.photo.src}
-              alt={DEAR_DAY.photo.alt}
-              fallbackLabel={DEAR_DAY.photo.title}
-              className="w-full h-full object-cover object-[center_65%] transition-transform duration-300 group-hover:scale-[1.03]"
-            />
-            <span className="absolute top-2.5 right-2.5 inline-flex items-center justify-center w-8 h-8 rounded-lg bg-black/50 text-white opacity-90 group-hover:opacity-100 transition-opacity">
-              <Expand className="w-3.5 h-3.5" aria-hidden="true" />
-            </span>
-          </button>
-
-          <div className="flex-1 flex flex-col justify-center text-center sm:text-left">
-            <p className="text-xs font-medium text-[#854D0E] mb-1.5 inline-flex items-center justify-center sm:justify-start gap-1.5">
+        <div className="mt-10 bg-[#FAFBF9] border border-[#14532D]/10 rounded-xl overflow-hidden sm:p-6 flex flex-col sm:flex-row-reverse items-stretch gap-5 sm:gap-7">
+          <div className="flex-1 flex flex-col justify-center text-left px-5 pt-5 sm:p-0">
+            <p className="text-xs font-medium text-[#854D0E] mb-1.5 inline-flex items-center gap-1.5">
               <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
               <span>{DEAR_DAY.eyebrow}</span>
             </p>
@@ -263,6 +246,23 @@ export function ProgramsSection() {
               {DEAR_DAY.quote}
             </p>
           </div>
+
+          <button
+            type="button"
+            onClick={() => setDearLightboxOpen(true)}
+            className="group relative w-full sm:w-56 lg:w-64 shrink-0 aspect-[3/4] sm:rounded-lg overflow-hidden bg-[#F1F5F2] border-t sm:border border-[#14532D]/10 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14532D]"
+            aria-label={`Enlarge photograph: ${DEAR_DAY.photo.title}`}
+          >
+            <SafeImage
+              src={DEAR_DAY.photo.src}
+              alt={DEAR_DAY.photo.alt}
+              fallbackLabel={DEAR_DAY.photo.title}
+              className="w-full h-full object-cover object-[center_65%] transition-transform duration-300 group-hover:scale-[1.03]"
+            />
+            <span className="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-lg bg-black/50 text-white opacity-90 group-hover:opacity-100 transition-opacity">
+              <Expand className="w-4 h-4" aria-hidden="true" />
+            </span>
+          </button>
         </div>
       </div>
 
