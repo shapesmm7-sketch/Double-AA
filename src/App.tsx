@@ -5,6 +5,11 @@ import {WhyDoubleAA} from './components/WhyDoubleAA';
 import {ProgramsSection} from './components/ProgramsSection';
 import {AdmissionsSection} from './components/AdmissionsSection';
 import {CampusGallery} from './components/CampusGallery';
+import {MddSection} from './components/MddSection';
+import {CreativeWearSection} from './components/CreativeWearSection';
+import {GamesSportsSection} from './components/GamesSportsSection';
+import {OutingShoppingSection} from './components/OutingShoppingSection';
+import {GraduationSection} from './components/GraduationSection';
 import {CalendarAndFaq} from './components/CalendarAndFaq';
 import {RegistrationContactSection} from './components/RegistrationContactSection';
 import {Footer} from './components/Footer';
@@ -34,6 +39,11 @@ export default function App() {
         <ProgramsSection />
         <AdmissionsSection onSelectClassForRegister={handleSelectClassForRegister} />
         <CampusGallery />
+        <MddSection />
+        <CreativeWearSection />
+        <GamesSportsSection />
+        <OutingShoppingSection />
+        <GraduationSection />
         <CalendarAndFaq />
         <RegistrationContactSection preselectedClass={preselectedClass} />
       </main>

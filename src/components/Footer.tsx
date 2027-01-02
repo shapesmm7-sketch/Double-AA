@@ -38,6 +38,31 @@ export function Footer() {
                 </a>
               </li>
               <li>
+                <a href="#mdd" className="hover:text-white hover:underline underline-offset-4">
+                  Music, Dance &amp; Drama (MDD)
+                </a>
+              </li>
+              <li>
+                <a href="#creative-wear" className="hover:text-white hover:underline underline-offset-4">
+                  Creative Wear Showcase
+                </a>
+              </li>
+              <li>
+                <a href="#sports" className="hover:text-white hover:underline underline-offset-4">
+                  Games &amp; Sports
+                </a>
+              </li>
+              <li>
+                <a href="#outing-shopping" className="hover:text-white hover:underline underline-offset-4">
+                  Outing &amp; Shopping
+                </a>
+              </li>
+              <li>
+                <a href="#graduation" className="hover:text-white hover:underline underline-offset-4">
+                  Top Class Graduation
+                </a>
+              </li>
+              <li>
                 <a href="#faq" className="hover:text-white hover:underline underline-offset-4">
                   Frequently Asked Questions
                 </a>

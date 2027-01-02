@@ -10,6 +10,10 @@ const NAV_LINKS = [
   {label: 'Programs', href: '#programs'},
   {label: 'Admissions', href: '#admissions'},
   {label: 'Campus Life', href: '#campus-life'},
+  {label: 'MDD', href: '#mdd'},
+  {label: 'Creative Wear', href: '#creative-wear'},
+  {label: 'Sports', href: '#sports'},
+  {label: 'Outing', href: '#outing-shopping'},
   {label: 'FAQ', href: '#faq'},
   {label: 'Contact', href: '#contact'},
 ];
@@ -29,7 +33,7 @@ export function Navbar({onRegisterClick}: NavbarProps) {
         </a>
 
         {/* Zone 2: 5 concise single-line text nav links */}
-        <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-[#2C3E33]" aria-label="Primary navigation">
+        <nav className="hidden lg:flex items-center gap-3.5 xl:gap-6 text-sm font-medium text-[#2C3E33]" aria-label="Primary navigation">
           {NAV_LINKS.map((item) => (
             <a
               key={item.href}
@@ -54,7 +58,7 @@ export function Navbar({onRegisterClick}: NavbarProps) {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-[#14532D] hover:bg-[#14532D]/5 transition-colors cursor-pointer"
+            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-[#14532D] hover:bg-[#14532D]/5 transition-colors cursor-pointer"
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
           >
@@ -64,7 +68,7 @@ export function Navbar({onRegisterClick}: NavbarProps) {
       </div>
 
       {mobileOpen && (
-        <div className="md:hidden border-t border-[#14532D]/10 bg-[#FAFBF9] px-4 py-4 space-y-1">
+        <div className="lg:hidden border-t border-[#14532D]/10 bg-[#FAFBF9] px-4 py-4 space-y-1">
           {NAV_LINKS.map((item) => (
             <a
               key={item.href}

@@ -136,8 +136,8 @@ export function RegistrationContactSection({
   return (
     <section id="contact" className="py-16 lg:py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
-        {/* Left Column: Location, Directions & Enquiries */}
-        <div className="lg:col-span-5 flex flex-col justify-between space-y-8">
+        {/* Left Column: Location & Enquiries */}
+        <div className="lg:col-span-5 space-y-8">
           <div>
             <p className="text-xs font-medium text-[#854D0E] mb-2">
               Visit Our Campus · For Enquiries
@@ -188,15 +188,6 @@ export function RegistrationContactSection({
                 </div>
               </div>
             </div>
-          </div>
-
-          <div className="bg-[#FAFBF9] border border-[#14532D]/10 rounded-xl p-5">
-            <p className="text-xs font-semibold text-[#14532D] mb-1.5">
-              Directions Along Gulu–Kampala Highway
-            </p>
-            <p className="text-sm text-[#3A4D42] leading-relaxed">
-              Find Double AA City Nursery and Primary School along the Gulu to Kampala Highway in Layibi Division, opposite Lubaga Kica Tree Nursery Bed, near Petrocity Petrol Station.
-            </p>
           </div>
         </div>
 
